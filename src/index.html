@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GDG Strategic Plan Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA;
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+
+        .flow-arrow {
+            content: '';
+            width: 2px;
+            background-color: #EB6841;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .flow-arrow::after {
+            content: '▼';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #EB6841;
+            font-size: 1.5rem;
+        }
+
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background-color: #00A0B0;
+            transform: translateX(-50%);
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #EB6841;
+            border: 3px solid #F8F9FA;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#00A0B0] mb-2">GDG Strategic Seasonal Plan</h1>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">An overview of our core initiatives, from continuous
+                skill development to flagship community events for Q4 2025 - Q3 2026.</p>
+        </header>
+
+        <main class="space-y-16">
+
+            <section id="baseline">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-[#6A4A3C]">Part 1: The Foundation</h2>
+                    <p class="text-md text-gray-600 mt-1">Ongoing volunteer training is the bedrock of our chapter's
+                        success across these key tracks.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 max-w-4xl mx-auto">
+
+                    <div
+                        class="bg-white rounded-xl shadow-lg p-4 md:p-6 flex flex-col items-center justify-center text-center aspect-square">
+                        <div class="mb-3 h-12 w-12 flex items-center justify-center">
+
+                            <div class="relative w-8 h-8">
+                                <div class="absolute top-0 left-0 w-6 h-6 border-4 border-[#00A0B0] rounded-md"></div>
+                                <div class="absolute bottom-0 right-0 w-6 h-6 bg-[#00A0B0]/30 rounded-md"></div>
+                            </div>
+                        </div>
+                        <h4 class="font-bold text-md md:text-lg text-[#6A4A3C]">Graphic Design</h4>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-xl shadow-lg p-4 md:p-6 flex flex-col items-center justify-center text-center aspect-square">
+                        <div class="mb-3 h-12 w-12 flex items-center justify-center">
+
+                            <div
+                                class="w-0 h-0 border-t-[18px] border-t-transparent border-l-[28px] border-l-[#CC333F] border-b-[18px] border-b-transparent rounded-sm">
+                            </div>
+                        </div>
+                        <h4 class="font-bold text-md md:text-lg text-[#6A4A3C]">Video Editing</h4>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-xl shadow-lg p-4 md:p-6 flex flex-col items-center justify-center text-center aspect-square">
+                        <div class="mb-3 h-12 w-12 flex items-center justify-center">
+
+                            <div class="w-10 h-10 bg-[#EB6841] transform scale-90"
+                                style="clip-path: polygon(50% 0%, 100% 10%, 100% 60%, 50% 100%, 0% 60%, 0% 10%);"></div>
+                        </div>
+                        <h4 class="font-bold text-md md:text-lg text-[#6A4A3C]">Cybersecurity</h4>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-xl shadow-lg p-4 md:p-6 flex flex-col items-center justify-center text-center aspect-square">
+                        <div class="mb-3 h-12 w-12 flex items-center justify-center">
+                            <span class="text-4xl font-black text-[#00A0B0] opacity-80">&lt;/&gt;</span>
+                        </div>
+                        <h4 class="font-bold text-md md:text-lg text-[#6A4A3C]">Web Development</h4>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-xl shadow-lg p-4 md:p-6 flex flex-col items-center justify-center text-center aspect-square">
+                        <div class="mb-3 h-12 w-12 flex items-center justify-center">
+
+                            <div class="relative w-10 h-10">
+                                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-4 h-4 bg-[#EDC951] rounded-full">
+                                </div>
+                                <div class="absolute bottom-0 left-0 w-4 h-4 bg-[#EDC951] rounded-full"></div>
+                                <div class="absolute bottom-0 right-0 w-4 h-4 bg-[#EDC951] rounded-full"></div>
+                                <div
+                                    class="absolute top-[8px] left-[9px] w-[14px] h-[2px] bg-[#EDC951]/70 transform rotate-[45deg]">
+                                </div>
+                                <div
+                                    class="absolute top-[8px] right-[9px] w-[14px] h-[2px] bg-[#EDC951]/70 transform -rotate-[45deg]">
+                                </div>
+                                <div class="absolute bottom-[6px] left-[5px] w-[20px] h-[2px] bg-[#EDC951]/70"></div>
+                            </div>
+                        </div>
+                        <h4 class="font-bold text-md md:text-lg text-[#6A4A3C]">AI/ML</h4>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-xl shadow-lg p-4 md:p-6 flex flex-col items-center justify-center text-center aspect-square">
+                        <div class="mb-3 h-12 w-12 flex items-center justify-center">
+
+                            <div class="w-8 h-12 border-[3px] border-[#6A4A3C] rounded-lg relative">
+                                <div class="w-3 h-1 bg-[#6A4A3C] rounded-full mx-auto mt-[2px]"></div>
+                                <div
+                                    class="absolute bottom-1 left-1/2 -translate-x-1/2 w-2 h-2 border-[2px] border-[#6A4A3C] rounded-full">
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="font-bold text-md md:text-lg text-[#6A4A3C]">Mobile Development</h4>
+                    </div>
+                </div>
+            </section>
+
+            <section id="continuous-engagement">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-[#EDC951]">Part 2: Continuous Community Engagement</h2>
+                    <p class="text-md text-gray-600 mt-1">Running in parallel to our major events, these ad-hoc sessions
+                        keep our community active and learning throughout the year.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 max-w-5xl mx-auto">
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                        <div class="mb-4 h-12 w-12 mx-auto flex items-center justify-center">
+                            <div class="w-10 h-10 relative">
+                                <div class="w-4 h-4 border-2 border-[#EDC951] rounded-full absolute top-0 left-0"></div>
+                                <div class="w-4 h-4 border-2 border-[#EDC951] rounded-full absolute bottom-0 left-1/2">
+                                </div>
+                                <div class="w-4 h-4 border-2 border-[#EDC951] rounded-full absolute top-0 right-0">
+                                </div>
+                                <div class="w-full h-0.5 bg-[#EDC951]/50 absolute top-2 left-0"></div>
+                                <div class="w-0.5 h-full bg-[#EDC951]/50 absolute left-1/2 top-0 -translate-x-1/2">
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold text-[#6A4A3C]">Tech Talks</h4>
+                        <p class="text-gray-600 mt-2 text-sm">Deep dives into specific technologies and trends,
+                            presented by industry experts and seasoned community members.</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                        <div class="mb-4 h-12 w-12 mx-auto flex items-center justify-center">
+                            <div class="w-10 h-10 relative">
+                                <div class="absolute left-0 top-1/2 -translate-y-1/2 text-2xl font-bold text-[#EDC951]">
+                                    &lt;</div>
+                                <div
+                                    class="absolute right-0 top-1/2 -translate-y-1/2 text-2xl font-bold text-[#EDC951]">
+                                    &gt;</div>
+                                <div
+                                    class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-[2px] w-4 h-0.5 bg-[#EDC951] transform -rotate-45">
+                                </div>
+                                <div
+                                    class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-[2px] w-4 h-0.5 bg-[#EDC951] transform rotate-45">
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold text-[#6A4A3C]">Hands-on Workshops</h4>
+                        <p class="text-gray-600 mt-2 text-sm">Interactive, practical sessions where members get to build
+                            projects and learn new skills with expert guidance.</p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                        <div class="mb-4 h-12 w-12 mx-auto flex items-center justify-center">
+                            <div class="w-10 h-10 relative">
+                                <div class="w-4 h-10 bg-[#EDC951]/30 rounded-full absolute left-0 top-0"></div>
+                                <div class="w-4 h-10 bg-[#EDC951]/30 rounded-full absolute right-0 top-0"></div>
+                                <div class="absolute w-full h-4 bg-white top-1/2 -translate-y-1/2"></div>
+                                <div
+                                    class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 font-serif italic text-3xl text-[#EDC951]">
+                                    “</div>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold text-[#6A4A3C]">Fireside Chats</h4>
+                        <p class="text-gray-600 mt-2 text-sm">Candid conversations and Q&A sessions with tech leaders,
+                            founders, and innovators sharing their journeys.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hackathon">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-[#CC333F]">Part 3: The "X Company" Hackathon</h2>
+                    <p class="text-md text-gray-600 mt-1">A three-phase journey from ideation to internship.</p>
+                </div>
+                <div class="relative flex flex-col items-center space-y-8">
+
+                    <div class="w-full max-w-2xl bg-white rounded-xl shadow-lg p-6 z-10 text-center">
+                        <span class="text-sm font-bold uppercase text-[#CC333F]">Phase 1: Q4 2025</span>
+                        <h3 class="text-2xl font-bold mt-1">Planning & Sponsor Outreach</h3>
+                        <p class="text-gray-600 mt-2">Finalize the theme, draft proposals, and secure a partnership with
+                            "X Company" to define challenges and internship opportunities.</p>
+                    </div>
+
+                    <div class="h-16 w-full relative">
+                        <div class="flow-arrow h-full"></div>
+                    </div>
+
+                    <div class="w-full max-w-2xl bg-white rounded-xl shadow-lg p-6 z-10 text-center">
+                        <span class="text-sm font-bold uppercase text-[#CC333F]">Phase 2: Q1 2026</span>
+                        <h3 class="text-2xl font-bold mt-1">Preparatory Workshops</h3>
+                        <p class="text-gray-600 mt-2">Equip participants with the necessary skills through a series of
+                            workshops covering tech fundamentals, advanced topics, and pitching strategies.</p>
+                    </div>
+
+                    <div class="h-16 w-full relative">
+                        <div class="flow-arrow h-full"></div>
+                    </div>
+
+                    <div class="w-full max-w-2xl bg-white rounded-xl shadow-lg p-6 z-10 text-center">
+                        <span class="text-sm font-bold uppercase text-[#CC333F]">Phase 3: Late Q1 2026</span>
+                        <h3 class="text-2xl font-bold mt-1">Hackathon & Post-Event</h3>
+                        <p class="text-gray-600 mt-2">Execute the hackathon weekend, from opening ceremony to final
+                            pitches. Announce winners and facilitate the internship onboarding process.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="tedx">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-[#00A0B0]">Part 4: The TEDx Conference</h2>
+                    <p class="text-md text-gray-600 mt-1">Establishing our chapter as a hub for tech thought leadership.
+                    </p>
+                </div>
+                <div class="relative p-8">
+                    <div class="timeline-line"></div>
+
+                    <div class="mb-12 flex items-center w-full">
+                        <div class="w-1/2 flex justify-end pr-8">
+                            <div class="bg-white rounded-xl shadow-lg p-6 max-w-sm">
+                                <span class="text-sm font-bold uppercase text-[#00A0B0]">Phase 1: Q2 2026</span>
+                                <h3 class="text-xl font-bold mt-1">Curation & Planning</h3>
+                                <p class="text-gray-600 mt-2">Finalize the event theme, secure the TEDx license, and
+                                    open the call for speakers. Select a diverse lineup and begin venue booking.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="w-1/2"></div>
+                    </div>
+
+                    <div class="mb-12 flex items-center w-full">
+                        <div class="w-1/2"></div>
+                        <div class="timeline-dot"></div>
+                        <div class="w-1/2 flex justify-start pl-8">
+                            <div class="bg-white rounded-xl shadow-lg p-6 max-w-sm">
+                                <span class="text-sm font-bold uppercase text-[#00A0B0]">Phase 2: Q3 2026</span>
+                                <h3 class="text-xl font-bold mt-1">Speaker Development</h3>
+                                <p class="text-gray-600 mt-2">Work closely with speakers through intensive coaching
+                                    sessions and rehearsals to refine their talks and stage presence.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center w-full">
+                        <div class="w-1/2 flex justify-end pr-8">
+                            <div class="bg-white rounded-xl shadow-lg p-6 max-w-sm">
+                                <span class="text-sm font-bold uppercase text-[#00A0B0]">Phase 3: Late Q3 2026</span>
+                                <h3 class="text-xl font-bold mt-1">Event Execution</h3>
+                                <p class="text-gray-600 mt-2">Deliver a flawless TEDx event. Manage professional
+                                    recording and submit the talks to the official channels for global reach.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-dot"></div>
+                        <div class="w-1/2"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="overview">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-[#EB6841]">Part 5: The Year at a Glance</h2>
+                    <p class="text-md text-gray-600 mt-1">Distribution of key activities and major event focus across
+                        the four quarters.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+                    <h3 class="text-xl font-semibold text-center mb-4">Quarterly Focus Distribution</h3>
+                    <p class="text-center text-gray-500 mb-6">This visualization illustrates the primary focus for each
+                        quarter, balancing ongoing training with the intensive planning and execution cycles of our
+                        flagship events.</p>
+                    <div class="chart-container">
+                        <canvas id="quarterlyFocusChart"></canvas>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+
+        const quarterlyFocusCtx = document.getElementById('quarterlyFocusChart').getContext('2d');
+        new Chart(quarterlyFocusCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Q4 2025: Hackathon Planning', 'Q1 2026: Hackathon Execution', 'Q2 2026: TEDx Planning', 'Q3 2026: TEDx Execution'],
+                datasets: [{
+                    label: 'Quarterly Focus',
+                    data: [25, 30, 25, 20],
+                    backgroundColor: ['#CC333F', '#EB6841', '#00A0B0', '#EDC951'],
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'top',
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>
